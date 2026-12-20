@@ -56,17 +56,17 @@ export function Skills() {
 
       <div className="container mx-auto mb-20 text-center" >
         <Typography 
-          placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+          placeholder={undefined}  
           color="blue-gray" className="mb-2 font-bold uppercase">
           my skills
         </Typography>
         <Typography 
-          placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+          placeholder={undefined}  
           variant="h1" color="blue-gray" className="mb-4">
           What I do
         </Typography>
         <Typography
-          placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+          placeholder={undefined}  
           variant="lead"
           className="mx-auto w-full !text-gray-500 lg:w-10/12"
         >

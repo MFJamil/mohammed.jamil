@@ -16,28 +16,28 @@ export function ContactForm() {
   return (
     <section className="px-8 py-16" id="contact">
       <div className="container mx-auto mb-20 text-center">
-        <Typography variant="h1" color="blue-gray" className="mb-4" placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}>
+        <Typography variant="h1" color="blue-gray" className="mb-4" placeholder={undefined}  >
           Contact Us
         </Typography>
         <Typography
           variant="lead"
-          className="mx-auto w-full lg:w-5/12 !text-gray-500" placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}>
+          className="mx-auto w-full lg:w-5/12 !text-gray-500" placeholder={undefined}  >
           Ready to get started? Feel free to reach out through the contact form,
           and let&apos;s embark on a journey of innovation and success.
         </Typography>
       </div>
       <div>
-        <Card shadow={true} className="container mx-auto border border-gray/50" placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}>
+        <Card shadow={true} className="container mx-auto border border-gray/50" placeholder={undefined}  >
           <CardBody 
-            placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+            placeholder={undefined}  
             className="grid grid-cols-1 lg:grid-cols-7 md:gap-10">
             <div className="w-full col-span-3 rounded-lg h-full py-8 p-5 md:p-16 bg-gray-900">
               <Typography variant="h4" color="white" className="mb-2" 
-              placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}>
+              placeholder={undefined}  >
                 Contact Information
               </Typography>
               <Typography
-                placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+                placeholder={undefined}  
                 variant="lead"
                 className="mx-auto mb-8 text-base !text-gray-500"
               >
@@ -47,7 +47,7 @@ export function ContactForm() {
               <div className="flex gap-5">
                 <PhoneIcon className="h-6 w-6 text-white" />
                 <Typography  
-                  placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+                  placeholder={undefined}  
                   variant="h6" color="white" className="mb-2">
                   +49(163) 130 7791
                 </Typography>
@@ -55,7 +55,7 @@ export function ContactForm() {
               <div className="flex my-2 gap-5">
                 <EnvelopeIcon className="h-6 w-6 text-white" />
                 <Typography 
-                  placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+                  placeholder={undefined}  
                   variant="h6" color="white" className="mb-2">
                   mf.jamil@yahoo.com
                 </Typography>
@@ -63,24 +63,24 @@ export function ContactForm() {
               <div className="flex mb-10 gap-5">
                 <TicketIcon className="h-6 w-6 text-white" />
                 <Typography 
-                  placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+                  placeholder={undefined}  
                   variant="h6" color="white" className="mb-2">
                   Open Support Ticket
                 </Typography>
               </div>
               <div className="flex items-center gap-5">
                 <IconButton 
-                  placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+                  placeholder={undefined}  
                   variant="text" color="white">
                   <i className="fa-brands fa-facebook text-lg" />
                 </IconButton>
                 <IconButton 
-                  placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+                  placeholder={undefined}  
                   variant="text" color="white">
                   <i className="fa-brands fa-instagram text-lg" />
                 </IconButton>
                 <IconButton 
-                  placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+                  placeholder={undefined}  
                   variant="text" color="white">
                   <i className="fa-brands fa-github text-lg" />
                 </IconButton>
@@ -127,7 +127,7 @@ export function ContactForm() {
                   }}
                 />
                 <Typography
-                  placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+                  placeholder={undefined}  
                   variant="lead"
                   className="!text-blue-gray-500 text-sm mb-2"
                 >
@@ -160,7 +160,7 @@ export function ContactForm() {
                   }}
                 />
                 <div className="w-full flex justify-end">
-                  <Button placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined} className="w-full md:w-fit" color="gray" size="md">
+                  <Button placeholder={undefined}   className="w-full md:w-fit" color="gray" size="md">
                     Send message
                   </Button>
                 </div>

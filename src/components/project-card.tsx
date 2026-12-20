@@ -16,10 +16,10 @@ interface ProjectCardProps {
 export function ProjectCard({ img, title, desc }: ProjectCardProps) {
   return (
     <Card 
-      placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+      placeholder={undefined}  
       color="transparent" shadow={false}>
       <CardHeader 
-        placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+        placeholder={undefined}  
         floated={false} className="mx-0 mt-0 mb-6 h-48">
         <Image
           src={img}
@@ -30,25 +30,25 @@ export function ProjectCard({ img, title, desc }: ProjectCardProps) {
         />
       </CardHeader>
       <CardBody 
-        placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+        placeholder={undefined}  
         className="p-0">
         <a
           href="#"
           className="text-blue-gray-900 transition-colors hover:text-gray-800"
         >
           <Typography
-            placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+            placeholder={undefined}  
              variant="h5" className="mb-2">
             {title}
           </Typography>
         </a>
         <Typography 
-          placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+          placeholder={undefined}  
           className="mb-6 font-normal !text-gray-500">
           {desc}
         </Typography>
         <Button 
-          placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+          placeholder={undefined}  
 
           color="gray" size="sm">
           see details

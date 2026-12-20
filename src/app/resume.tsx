@@ -30,12 +30,12 @@ export function Resume() {
       <div className="container mx-auto grid w-full grid-cols-1 items-center gap-16 lg:grid-cols-2">
         <div className="col-span-1">
           <Typography 
-            placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+            placeholder={undefined}  
             variant="h2" color="blue-gray">
             My Resume
           </Typography>
           <Typography 
-            placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+            placeholder={undefined}  
 
             className="mb-4 mt-3 w-9/12 font-normal !text-gray-500">
             Highly skilled and creative Web Developer with 5+ years of
@@ -43,7 +43,7 @@ export function Resume() {
             websites and web applications.
           </Typography>
           <Button
-            placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+            placeholder={undefined}  
             variant="text"
             color="gray"
             className="flex items-center gap-2"

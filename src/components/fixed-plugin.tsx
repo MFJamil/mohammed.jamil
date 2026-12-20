@@ -6,7 +6,7 @@ export function FixedPlugin() {
   return (
     <a href="https://www.material-tailwind.com" target="_blank">
       <Button
-        placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+        placeholder={undefined}  
         color="white"
         size="sm"
         className="!fixed bottom-4 right-4 flex gap-1 pl-2 items-center border border-blue-gray-50"

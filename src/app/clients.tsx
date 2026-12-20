@@ -11,7 +11,7 @@ export function Clients() {
   return (
     <section className="px-8 py-28" id="clients">
       <div className="container mx-auto text-center">
-        <Typography variant="h6" color="blue-gray" className="mb-8" placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}>
+        <Typography variant="h6" color="blue-gray" className="mb-8" placeholder={undefined}  >
           My awesome clients
         </Typography>
         <div className="flex flex-wrap items-center justify-center gap-6">

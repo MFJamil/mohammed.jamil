@@ -18,12 +18,12 @@ export function PopularClients() {
       <div className="container mx-auto grid items-center place-items-center">
         <div className="text-center">
           <Typography 
-            placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+            placeholder={undefined}  
             variant="h6" className="mb-4 uppercase !text-gray-500">
             POPULAR CLIENTS
           </Typography>
           <Typography 
-            placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+            placeholder={undefined}  
             variant="h2" color="blue-gray" className="mb-4">
             Trusted by over 10,000+ <br /> clients
           </Typography>

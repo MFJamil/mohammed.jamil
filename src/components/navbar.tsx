@@ -60,7 +60,7 @@ function NavItem({ children, href,target }: NavItemProps) {
   return (
     <li>
       <Typography 
-        placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+        placeholder={undefined}  
         as="a"
         href={href || "#"}
         target={target ? target: href ? "_blank" : "_self"}
@@ -88,7 +88,7 @@ export function Navbar() {
 
   return (
     <MTNavbar 
-      placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+      placeholder={undefined}  
       shadow={false} fullWidth className="border-0 sticky top-0 z-50">
       <div className="container mx-auto flex items-center justify-between">
         <ul className="ml-10 hidden items-center gap-8 lg:flex">
@@ -101,7 +101,7 @@ export function Navbar() {
                 
 
           <Typography 
-            placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+            placeholder={undefined}  
             color="blue-gray" className="text-lg font-bold">
 
             M.Jamil
@@ -117,7 +117,7 @@ export function Navbar() {
           ))}
         </ul>
         <IconButton
-          placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+          placeholder={undefined}  
           variant="text"
           color="gray"
           onClick={handleOpen}
@@ -143,7 +143,7 @@ export function Navbar() {
           <div className="mt-6 mb-4 flex items-center gap-2">
             <a href="https://www.material-tailwind.com/blocks" target="_blank">
               <Button 
-                placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+                placeholder={undefined}  
               color="gray">blocks</Button>
             </a>
           </div>

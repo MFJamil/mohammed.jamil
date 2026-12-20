@@ -51,13 +51,13 @@ export function Projects() {
     <section className="py-28 px-8" id="projects" >
       <div className="container mx-auto mb-20 text-center" >
         <Typography 
-          placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+          placeholder={undefined}  
 
           variant="h2" color="blue-gray" className="mb-4">
           My Projects
         </Typography>
         <Typography
-          placeholder={undefined} onPointerEnterCapture={undefined} onPointerLeaveCapture={undefined}
+          placeholder={undefined}  
           variant="lead"
           className="mx-auto w-full px-4 font-normal !text-gray-500 lg:w-6/12"
         >
