@@ -96,7 +96,7 @@ export function Navbar() {
                 width={80}
                 height={80}
                 alt="logo"
-                src="/image/design_1.png"
+                src="/image/mj_logo.png"
                 />
                 
 
