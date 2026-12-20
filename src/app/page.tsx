@@ -35,7 +35,7 @@ export default function Portfolio() {
       
       <div className="container mx-auto text-center w-full">
       <Image
-        width={640}
+        width={120}
         height={425}
         alt="Under Construction"
         className="w-full object-cover"

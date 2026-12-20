@@ -203,11 +203,9 @@
       <input name="start" type="range" min="1" max="100" value="45" id="start" onchange="startUpdate(this);" />
 
       <label for="height">Height</label>
-      <input name="height" type="range" min="30" max="1080" value="500" id="height" onchange="dataUpdate(this);" />
-
+      <input name="height" type="range" min="30" max="800" value="500" id="height" onchange="dataChange(this);" />
       <label for="width">Width</label>
-      <input name="width" type="range" min="50" max="1920" value="1000" id="width" onchange="dataUpdate(this);" />
-
+      <input name="width" type="range" min="50" max="1800" value="1000" id="width" onchange="dataChange(this);" />
       <div style="display: flex;flex-direction: row;">
         <input type="color" id="color1" name="color1" value="#005A8C" onchange="dataChange(this);">
         <input type="color" id="color2" name="color2" value="#B7F9AA" onchange="dataChange(this);">
@@ -314,7 +312,7 @@
     updateField('width',600);
     updateField('start',45);
     updateField('blockSize',16);
-    
+
   </script>
 
 
